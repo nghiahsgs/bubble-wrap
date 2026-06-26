@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="theme-color" content="#7c8cff" />
+<title>Bóp Bong Bóng Nilon 🫧</title>
+<meta name="description" content="Mô phỏng cảm giác bóp bong bóng nilon gói hàng — pop pop pop cho đã stress!" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫧</text></svg>" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🫧 Bóp Bong Bóng Nilon</h1>
+    <p class="tagline">Pop pop pop cho đã cái stress!</p>
+  </header>
+
+  <section class="stats">
+    <div class="stat">
+      <span class="stat-num" id="popped">0</span>
+      <span class="stat-label">Đã bóp</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num" id="remaining">0</span>
+      <span class="stat-label">Còn lại</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num" id="combo">0</span>
+      <span class="stat-label">Combo 🔥</span>
+    </div>
+  </section>
+
+  <main id="sheet" aria-label="Tấm bong bóng nilon"></main>
+
+  <div class="controls">
+    <button id="reset" class="btn">🔄 Tấm mới</button>
+    <button id="popall" class="btn btn-ghost">💥 Bóp hết</button>
+    <button id="sound" class="btn btn-ghost" aria-pressed="true">🔊 Âm thanh</button>
+    <label class="size-control">
+      Cỡ tấm
+      <select id="size">
+        <option value="small">Nhỏ</option>
+        <option value="medium" selected>Vừa</option>
+        <option value="large">Lớn</option>
+      </select>
+    </label>
+  </div>
+
+  <div id="celebrate" class="celebrate" hidden>🎉 Bóp hết rồi! Quá đã! 🎉</div>
+
+  <footer>
+    Made for fun · <a href="https://github.com/nghiahsgs" target="_blank" rel="noopener">github.com/nghiahsgs</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
